@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0a0a14;
+  color: #a8ff60;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  padding: 120px 20px 60px 20px;
+}
+
+header h1 {
+  font-size: 4rem;
+  margin: 0;
+  color: #a8ff60;
+  text-shadow: 0 0 20px #5eff00;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-top: 20px;
+  opacity: 0.8;
+}
+
+section {
+  max-width: 800px;
+  margin: 0 auto 80px auto;
+  padding: 0 20px;
+}
+
+h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  border-left: 4px solid #5eff00;
+  padding-left: 10px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  margin-top: 20px;
+  background: #5eff00;
+  color: #0a0a14;
+  text-transform: uppercase;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 6px;
+  box-shadow: 0 0 15px #5eff00;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #5eff00;
+}
+
+.links a {
+  color: #a8ff60;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  opacity: 0.6;
+  font-size: 0.9rem;
+}
